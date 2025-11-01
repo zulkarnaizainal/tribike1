@@ -3,8 +3,9 @@ services:
     name: tribike
     runtime: php
     plan: free
+    region: oregon
     buildCommand: ""
-    startCommand: php -S 0.0.0.0:$PORT -t .
+    startCommand: php -S 0.0.0.0:$PORT
     envVars:
       - key: PHP_VERSION
         value: 8.1
@@ -35,4 +36,4 @@ databases:
     databaseName: tribike
     user: tribike_user
     plan: free
-
+    region: oregon
